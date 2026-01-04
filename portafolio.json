@@ -1,0 +1,75 @@
+{
+  "icons": [
+    "🛒", "🔐", "💳", "📊", "🛍️", "🍔", "📦", "👤", 
+    "🤖", "📋", "💊", "🔒", "🎨", "🔄", "📱", "📧",
+    "💻", "🚀", "⚡", "🎯", "📈", "💡", "🔔", "🌐",
+    "🛠️", "📝", "🔍", "💬", "🎁", "🏆", "⭐", "🔑"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "category": "proyecto",
+      "title": "Sistema de Facturación Empresarial",
+      "subtitle": "Plataforma completa de gestión comercial",
+      "description": "Sistema robusto para generar facturas, administrar productos con funciones de agregar, editar y eliminar. Integra compras en línea, sistema de autenticación con roles de usuario, historial completo de ventas y control total del inventario.",
+      "features": [
+        {"iconIndex": 0, "title": "Gestión de Productos", "text": "CRUD completo con control de stock en tiempo real"},
+        {"iconIndex": 1, "title": "Roles y Permisos", "text": "Sistema de autenticación con Spring Security"},
+        {"iconIndex": 2, "title": "Pagos Integrados", "text": "Procesamiento seguro con PayPal Pay"},
+        {"iconIndex": 3, "title": "Historial de Ventas", "text": "Reportes detallados y análisis de transacciones"}
+      ],
+      "technologies": ["Java Spring Boot", "MySQL", "React", "PayPal API", "Spring Security", "HTML/CSS"],
+      "images": ["billing-1.gif", "billing-2.gif"],
+      "cta": "Solicitar Proyecto Similar"
+    },
+    {
+      "id": 2,
+      "category": "proyecto",
+      "title": "Sistema de Delivery",
+      "subtitle": "App de pedidos en línea con gestión integral",
+      "description": "Plataforma de delivery completa donde los usuarios pueden agregar productos al carrito, eliminar items, ajustar cantidades y categorizar alimentos. Incluye panel de administración para gestionar órdenes.",
+      "features": [
+        {"iconIndex": 4, "title": "Carrito Inteligente", "text": "Gestión dinámica de productos y cantidades"},
+        {"iconIndex": 5, "title": "Categorización", "text": "Organización de alimentos por categorías"},
+        {"iconIndex": 6, "title": "Gestión de Órdenes", "text": "Estados de pedido en tiempo real"},
+        {"iconIndex": 7, "title": "Autenticación", "text": "Login seguro y creación de cuentas"}
+      ],
+      "technologies": ["Java Spring Boot", "MongoDB", "React", "Spring Security", "HTML/CSS"],
+      "images": ["delivery-1.gif", "delivery-2.gif", "delivery-3.gif"],
+      "cta": "Solicitar Proyecto Similar"
+    },
+    {
+      "id": 3,
+      "category": "proyecto",
+      "title": "MySalud - Sistema de Salud con IA",
+      "subtitle": "Asistente médico inteligente con análisis de recetas",
+      "description": "Plataforma innovadora que utiliza Inteligencia Artificial para ayudar a las personas a comprender sus recetas médicas y diagnósticos. Genera un historial personalizado de cada paciente.",
+      "features": [
+        {"iconIndex": 8, "title": "IA Entrenada", "text": "Análisis inteligente de recetas y diagnósticos"},
+        {"iconIndex": 9, "title": "Historial Médico", "text": "Registro completo de prescripciones y tratamientos"},
+        {"iconIndex": 10, "title": "Explicaciones Claras", "text": "Traduce términos médicos a lenguaje simple"},
+        {"iconIndex": 11, "title": "Datos Seguros", "text": "Información médica protegida y confidencial"}
+      ],
+      "technologies": ["Java Spring Boot", "MongoDB", "React", "OpenAI API", "Spring Security"],
+      "images": ["mysalud-1.gif", "mysalud-2.gif"],
+      "cta": "Solicitar Proyecto Similar"
+    },
+    {
+      "id": 4,
+      "category": "experiencia",
+      "title": "Landing Page BPO Corporativa",
+      "subtitle": "Sitio web profesional para empresa de servicios",
+      "description": "Landing page moderna y responsive para empresa BPO. Diseño limpio con sección de servicios destacados, carrusel dinámico de clientes y formulario de contacto integrado.",
+      "features": [
+        {"iconIndex": 12, "title": "Diseño Moderno", "text": "UI/UX profesional y atractivo"},
+        {"iconIndex": 13, "title": "Carrusel de Clientes", "text": "Showcase dinámico con logos de empresas"},
+        {"iconIndex": 14, "title": "100% Responsive", "text": "Adaptado a todos los dispositivos"},
+        {"iconIndex": 15, "title": "Formulario Integrado", "text": "Captura de leads optimizada"}
+      ],
+      "technologies": ["React", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
+      "images": ["landing-1.gif", "landing-2.gif"],
+      "cta": "Solicitar Proyecto Similar"
+    }
+  ]
+}
+
